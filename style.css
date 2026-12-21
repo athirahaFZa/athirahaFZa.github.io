@@ -55,14 +55,15 @@ header {
     border-right: 1px solid var(--beige);
 }
 
-/* UTM LOGO - dikunci tinggi supaya tidak tarik header & teks lain */
+/* UTM LOGO - dikunci tinggi supaya nampak jelas tanpa tarik header & teks lain */
 .utm-logo {
-    height: 48px;
+    height: 58px;
     width: auto;
-    max-width: 240px;
+    max-width: 260px;
     object-fit: contain;
     display: block;
     flex-shrink: 0;
+    mix-blend-mode: multiply;
 }
 
 /* Same font size & style as NAA. */
@@ -79,7 +80,7 @@ header {
 
 .nav-links {
     display: flex;
-    gap: 28px;
+    gap: 20px;
     flex-wrap: wrap;
 }
 
@@ -605,9 +606,9 @@ footer {
     }
 
     .utm-logo {
-        height: 36px;
+        height: 42px;
         width: auto;
-        max-width: 170px;
+        max-width: 190px;
     }
 
     .course-code,
