@@ -1,3 +1,4 @@
+
 /* =================================
    GENERAL SETTINGS
 ================================= */
@@ -55,10 +56,10 @@ header {
     border-right: 1px solid var(--beige);
 }
 
-/* Preserves original logo proportions and colours */
+/* UTM LOGO - ENLARGED */
 .utm-logo {
-    height: 40px;
-    width: auto;
+    height: 75px;
+    width: 75px;
     object-fit: contain;
     display: block;
 }
@@ -278,7 +279,7 @@ header {
     margin-bottom: 4px;
 }
 
-/* Ruang gambar di bawah setiap sekolah/pendidikan */
+/* Education photos */
 .edu-photo {
     margin-top: auto;
     padding-top: 18px;
@@ -413,7 +414,7 @@ header {
     padding: 20px 0 10px;
 }
 
-/* BOLD & LARGE COMING SOON BADGE */
+/* Coming soon badge */
 .coming-soon-badge {
     display: inline-block;
     background-color: var(--burgundy);
@@ -440,35 +441,48 @@ header {
     padding: 14px 16px;
 }
 
+
+/* =================================
+   INDUSTRY TALK POSTERS
+================================= */
+
 .talk-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 20px;
 }
 
+/* Remove poster card frame and background */
 .talk-item {
-    background-color: #F4EBDD;
-    border: 1px solid var(--beige);
-    padding: 20px;
+    background-color: transparent;
+    border: none;
+    padding: 0;
 }
 
-/* Larger, uncropped poster display */
+/* Poster without frame, border or cropping */
 .talk-photo {
     width: 100%;
     height: auto;
-    min-height: 210px;
-    max-height: 360px;
-    object-fit: contain;
-    border: 2px dashed var(--beige);
-    background-color: #FBF6EE;
-    margin-bottom: 15px;
     display: block;
+    object-fit: contain;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+    background: transparent;
 }
+
+
+/* =================================
+   REPORT & LOG ACTIVITY LINKS
+================================= */
 
 .detail-links {
     display: flex;
     flex-direction: column;
     gap: 10px;
+    margin-top: 12px;
 }
 
 .detail-links.horizontal {
@@ -479,7 +493,7 @@ header {
 
 .detail-links a {
     color: var(--burgundy);
-    font-size: 11px;
+    font-size: 15px;
     font-weight: bold;
     letter-spacing: 1px;
     text-decoration: none;
@@ -490,7 +504,7 @@ header {
 }
 
 .sub-status {
-    font-size: 11px;
+    font-size: 14px;
     color: var(--muted);
 }
 
@@ -584,6 +598,11 @@ footer {
 
     header {
         padding: 20px 6%;
+    }
+
+    .utm-logo {
+        height: 60px;
+        width: 60px;
     }
 
     .course-code,
